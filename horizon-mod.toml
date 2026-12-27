@@ -1,0 +1,14 @@
+id = "keystrokesmod"
+name = "按键显示"
+version = "7.0"
+description = "按键显示（KeystrokesMod v7 NCLR 移植）：WASD、左右键（带 CPS）与空格条实时显示，按下高亮，键名跟随按键绑定，可停靠四角。右 Shift 打开功能菜单。"
+authors = ["Fyu", "boomboompower", "Sk1er", "NCLR port"]
+license = "MIT"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+wasm_memory_mib = 64
+
+[wasm]
+sha512 = "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

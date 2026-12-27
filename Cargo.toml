@@ -1,0 +1,11 @@
+[package]
+name = "keystrokesmod"
+version = "7.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+horizon-mod-api = { path = "../../../../crates/horizon-mod-api" }
+
+[workspace]
+exclude = [".horizon"]
